@@ -7,7 +7,8 @@ Task filters:
 1. [Eric](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:ericseppanen)
 1. [Arseny](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:arssher)
 1. [Polina](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:seymourisdead)
-1. [Dmitry](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:funbringer)
 1. [Patrick](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:patin)
+1. [Dmitry](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:funbringer)
 1. [Alexey](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:ololobus)
+1. [Nikita](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:ololobus)
 
