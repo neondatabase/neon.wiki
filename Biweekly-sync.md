@@ -11,4 +11,5 @@ Task filters:
 1. [Dmitry](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:funbringer)
 1. [Alexey](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:ololobus)
 1. [Nikita](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:ololobus)
+1. [Daniel](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:ololobus)
 
