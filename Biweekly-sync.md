@@ -12,3 +12,4 @@ Task filters:
 1. [Dmitry](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:funbringer)
 1. [Ann](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:lubennikovaav)
 1. [Kostya](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:knizhnik)
+1. [Mike](https://github.com/orgs/zenithdb/projects/1?card_filter_query=assignee:mklgallegos)
